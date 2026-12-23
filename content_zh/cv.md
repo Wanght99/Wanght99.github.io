@@ -29,7 +29,7 @@
 
 * **期刊审稿人**
   * **SCIE/SSCI**
-    * **JCR Q1**：Applied Spatial Analysis and Policy; BMC Psychology; Cities; Computers, Environment and Urban Systems; Frontiers in Psychology; Frontiers in Public Health; Humanities and Social Sciences Communications; Journal of Cleaner Production; Journal of Environmental Management; Journal of Transport Geography; Scientific Reports; Transport Policy; Transportation; Travel Behaviour and Society
+    * **JCR Q1**：Applied Spatial Analysis and Policy; BMC Psychology; Cities; Computers, Environment and Urban Systems; Frontiers in Psychology; Frontiers in Public Health; Humanities and Social Sciences Communications; Journal of Cleaner Production; Journal of Environmental Management; Journal of Environmental Psychology; Journal of Transport Geography; Scientific Reports; Transport Policy; Transportation; Travel Behaviour and Society
     * **JCR Q2**：Frontiers in Sustainable Food Systems; Journal of Asian Architecture and Building Engineering; Peer-to-Peer Networking and Applications
   * **ESCI**
     * **JCR Q1**：Cell Reports Sustainability; City and Environment Interactions; Discover Applied Sciences; Journal of Geovisualization and Spatial Analysis
